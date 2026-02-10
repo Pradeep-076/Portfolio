@@ -329,24 +329,75 @@
             
             <div class="contact-content">
                 <div class="contact-info">
-                    <div class="contact-row">
-                        <div class="info-item">
-                            <div class="info-icon">📧</div>
-                            <h3>Email</h3>
-                            <p><a href="mailto:pradeepvijay2006@gmail.com">pradeepvijay2006@gmail.com</a></p>
-                        </div>
-                        <div class="info-item">
-                            <div class="info-icon">📱</div>
-                            <h3>Phone</h3>
-                            <p><a href="tel:+919940943320">+91 9940943320</a></p>
-                        </div>
-                        <div class="info-item">
-                            <div class="info-icon">📍</div>
-                            <h3>Location</h3>
-                            <p>Namakkal, Tamil Nadu, India</p>
-                        </div>
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:pradeepvijay2006@gmail.com">pradeepvijay2006@gmail.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📱</div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+919940943320">+91 9940943320</a></p>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <h3>Location</h3>
+                        <p>Namakkal, Tamil Nadu, India</p>
                     </div>
                 </div>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            placeholder="Your Name"
+                            required
+                        >
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="your.email@example.com"
+                            required
+                        >
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input 
+                            type="text" 
+                            id="subject" 
+                            name="subject" 
+                            placeholder="What's this about?"
+                            required
+                        >
+                        <span class="error-message" id="subjectError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            rows="5"
+                            placeholder="Your message here..."
+                            required
+                        ></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                    <p class="form-note" id="formNote"></p>
+                </form>
             </div>
         </div>
     </section>
